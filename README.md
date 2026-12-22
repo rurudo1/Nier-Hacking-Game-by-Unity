@@ -55,3 +55,10 @@ https://github.com/user-attachments/assets/15a3f9d3-0000-45dc-9592-3d197681ffad
 
 - **면책 조항**: 본 프로젝트는 비상업적 학습 및 연구 목적의 팬 메이드 프로젝트(Fan-made / For educational purposes only)입니다.
 - **아트 및 오디오 리소스**: 일부 에셋은 원작 《NieR:Automata》에서 추출하거나 참고하여 사용하였으며, 모든 원작 지식재산권(IP)은 SQUARE ENIX 및 개발팀에 귀속됩니다. 저작권 관련 문제가 있을 시 연락 주시면 즉시 삭제 조치하겠습니다.
+
+---
+
+### 许可协议 / 라이선스
+本项目代码部分采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）发布（第三方美术与音频资产仍归原版权方所有）。
+
+본 프로젝트의 코드는 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)(`LicenseRef-MITNC-1.0`)에 따라 배포됩니다(제3자 아트 및 오디오 에셋의 권리는 원저작권자에게 귀속됩니다).
