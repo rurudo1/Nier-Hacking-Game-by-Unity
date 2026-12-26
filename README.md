@@ -59,6 +59,6 @@ https://github.com/user-attachments/assets/15a3f9d3-0000-45dc-9592-3d197681ffad
 ---
 
 ### 许可协议 / 라이선스
-本项目代码部分采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）发布（第三方美术与音频资产仍归原版权方所有）。
+本项目代码部分采用 [MIT + No Capture License (MITNC-1.1)](LICENSE)（`LicenseRef-MITNC-1.1`）发布（第三方美术与音频资产仍归原版权方所有）。
 
-본 프로젝트의 코드는 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)(`LicenseRef-MITNC-1.0`)에 따라 배포됩니다(제3자 아트 및 오디오 에셋의 권리는 원저작권자에게 귀속됩니다).
+본 프로젝트의 코드는 [MIT + No Capture License (MITNC-1.1)](LICENSE)(`LicenseRef-MITNC-1.1`)에 따라 배포됩니다(제3자 아트 및 오디오 에셋의 권리는 원저작권자에게 귀속됩니다).
